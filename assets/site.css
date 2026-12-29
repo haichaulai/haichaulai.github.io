@@ -118,6 +118,7 @@ code { background: rgba(127, 127, 127, .15); padding: 1px 5px; border-radius: 4p
 .step.wide { grid-template-columns: 1fr; }
 .step video {
   width: 100%;
+  height: auto;
   border-radius: 22px;
   display: block;
   background: #000;
