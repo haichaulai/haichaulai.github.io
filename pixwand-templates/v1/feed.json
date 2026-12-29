@@ -1,0 +1,110 @@
+{
+ "version": 1,
+ "week": "2026-W52",
+ "slideshow": [
+  {
+   "id": "newyear2027",
+   "symbol": "sparkles",
+   "names": {
+    "de": "Neujahr",
+    "en": "New Year",
+    "es": "Año Nuevo",
+    "fr": "Nouvel An",
+    "id": "Tahun Baru",
+    "it": "Capodanno",
+    "ja": "お正月",
+    "ko": "새해",
+    "pt-BR": "Ano-Novo",
+    "pt-PT": "Ano Novo",
+    "ru": "Новый год",
+    "th": "ปีใหม่",
+    "vi": "Năm mới",
+    "zh-Hans": "新年",
+    "zh-Hant": "新年"
+   },
+   "filter": "filter.vibrant",
+   "transitions": [
+    "starReveal",
+    "flash",
+    "spinZoom"
+   ],
+   "secondsPerImage": 1.2,
+   "kenBurns": true,
+   "moves": [
+    "zoomIn",
+    "zoomOut"
+   ],
+   "atmosphere": "sparkleDust",
+   "beatSync": true,
+   "week": "2026-W52"
+  },
+  {
+   "id": "winterwalk",
+   "symbol": "snowflake",
+   "names": {
+    "de": "Winterspaziergang",
+    "en": "Winter walk",
+    "es": "Paseo invernal",
+    "fr": "Balade d'hiver",
+    "id": "Jalan musim dingin",
+    "it": "Passeggiata d'inverno",
+    "ja": "冬のおさんぽ",
+    "ko": "겨울 산책",
+    "pt-BR": "Passeio de inverno",
+    "pt-PT": "Passeio de inverno",
+    "ru": "Зимняя прогулка",
+    "th": "เดินเล่นหน้าหนาว",
+    "vi": "Dạo mùa đông",
+    "zh-Hans": "冬日漫步",
+    "zh-Hant": "冬日漫步"
+   },
+   "filter": "filter.cool",
+   "transitions": [
+    "dreamy",
+    "dissolve"
+   ],
+   "secondsPerImage": 2.5,
+   "kenBurns": true,
+   "moves": [
+    "panLeft",
+    "panRight"
+   ],
+   "atmosphere": "softGlow",
+   "beatSync": false,
+   "week": "2026-W52"
+  },
+  {
+   "id": "retrorecap",
+   "symbol": "tv",
+   "names": {
+    "de": "Retro-Rückblick",
+    "en": "Retro recap",
+    "es": "Resumen retro",
+    "fr": "Récap rétro",
+    "id": "Rekap retro",
+    "it": "Riepilogo retrò",
+    "ja": "レトロ振り返り",
+    "ko": "레트로 리캡",
+    "pt-BR": "Retrospectiva retrô",
+    "pt-PT": "Retrospetiva retro",
+    "ru": "Ретро-итоги",
+    "th": "ย้อนวันวานเรโทร",
+    "vi": "Tổng kết retro",
+    "zh-Hans": "复古回顾",
+    "zh-Hant": "復古回顧"
+   },
+   "filter": "filter.film35",
+   "transitions": [
+    "glitch",
+    "rgbSplit",
+    "whipPan"
+   ],
+   "secondsPerImage": 1.0,
+   "kenBurns": false,
+   "moves": [],
+   "atmosphere": "scanlines",
+   "beatSync": true,
+   "week": "2026-W52"
+  }
+ ]
+}
